@@ -262,8 +262,9 @@ export function AppSidebar() {
 			>
 				{isCollapsed ? (
 					<div className="relative flex size-9 items-center justify-center">
-						<CloudflareLogo
-							variant="glyph"
+						<img
+							src="/achiko.svg"
+							alt=""
 							className="size-7 shrink-0 transition-opacity group-hover/sidebar:opacity-0 group-focus-within/sidebar:opacity-0"
 						/>
 						<Sidebar.Trigger
@@ -277,12 +278,13 @@ export function AppSidebar() {
 							to="/"
 							className="flex min-w-0 flex-1 items-center gap-2.5 text-kumo-strong"
 						>
-							<CloudflareLogo
-								variant="glyph"
+							<img
+								src="/achiko.svg"
+								alt=""
 								className="size-7 shrink-0"
 							/>
 							<span className="min-w-0 flex-1 truncate text-base font-black font-funky-mono uppercase tracking-wide">
-								Build
+								Achiko AI
 							</span>
 						</Link>
 						<Sidebar.Trigger
